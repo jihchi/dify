@@ -61,5 +61,5 @@ image = { version = "0.25.2", default-features = true }
 image = { version = "0.25.2", default-features = false }
 getopts = "0.2.21"
 anyhow = "1.0.40"
-colored = "2.0.0"
+colored = { package = "tinto", version = "0.1" }
 rayon = "1.5.0"
